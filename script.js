@@ -83,7 +83,7 @@ defineBlocks([
 
 function initializeBlockly() {
   workspace = Blockly.inject(workspaceContainer, {
-    media: './blockly-media/',
+    media: './blockly/media/',
     toolbox: getToolbox(0), toolboxPosition: 'start', trashcan: true, renderer: 'zelos',
     grid: { spacing: 24, length: 3, colour: 'rgba(124,140,255,.18)', snap: true },
     zoom: { controls: true, wheel: true, startScale: .9, maxScale: 1.4, minScale: .6, scaleSpeed: 1.1 },
